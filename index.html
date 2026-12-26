@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Darstellung fragwürdig – ein Hinweis für mehr Kontext, sorgfältiges Lesen und eigenständige Prüfung.">
+<meta name="theme-color" content="#17243a">
+<title>Darstellung fragwürdig</title>
+<style>
+:root{color-scheme:light;--ink:#17243a;--muted:#586579;--paper:#f4f6f8;--white:#fff;--line:#dce2e9;--accent:#d45a38;--accent-dark:#a83c25}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+header{background:var(--ink);color:#fff;padding:22px max(24px,calc((100% - 1080px)/2));display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{font-weight:750;letter-spacing:.02em}.brand span{color:#f0a18a}nav{display:flex;gap:22px;flex-wrap:wrap}nav a{color:#e8edf4;text-decoration:none;font-size:.94rem}nav a:hover{text-decoration:underline}
+main{max-width:1080px;margin:auto;padding:0 24px}.hero{padding:76px 0 64px;max-width:850px}.eyebrow{text-transform:uppercase;letter-spacing:.13em;font-weight:750;font-size:.78rem;color:var(--accent)}h1{font-size:clamp(2.6rem,7vw,5.1rem);line-height:1.04;letter-spacing:-.055em;margin:12px 0 24px}h2{font-size:clamp(1.55rem,3vw,2.1rem);line-height:1.2;letter-spacing:-.025em;margin:0 0 15px}p{margin:0 0 16px}.lead{font-size:1.22rem;color:#35445a;max-width:720px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:7px;padding:13px 19px;font:700 1rem system-ui;cursor:pointer;text-decoration:none}.primary{background:var(--accent);color:white}.primary:hover{background:var(--accent-dark)}.secondary{background:white;color:var(--ink);border:1px solid var(--line)}.secondary:hover{border-color:#9aa8b8}
+section{padding:52px 0;border-top:1px solid var(--line)}.intro-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:34px;align-items:start}.note{background:#fff;border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:8px;padding:23px 24px;box-shadow:0 8px 26px #17243a0a}.note strong{display:block;margin-bottom:8px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:26px}.step{background:#fff;border:1px solid var(--line);border-radius:8px;padding:22px}.num{font-size:.8rem;color:var(--accent);font-weight:800;letter-spacing:.1em}.step h3{margin:8px 0;font-size:1.08rem}
+.copy-panel{background:var(--ink);color:#fff;border-radius:10px;padding:28px;display:grid;grid-template-columns:1fr auto;gap:22px;align-items:center}.copy-panel p{color:#e2e8f0;margin:0}.copy-panel .btn{white-space:nowrap;background:#fff;color:var(--ink)}.copy-panel .btn:hover{background:#e8edf4}
+.small{font-size:.9rem;color:var(--muted)}.faq{display:grid;grid-template-columns:1fr 1fr;gap:22px}.faq article{padding:18px 0;border-bottom:1px solid var(--line)}.faq h3{margin:0 0 8px;font-size:1.05rem}
+footer{background:#e9edf1;margin-top:36px;padding:28px 24px;color:var(--muted);font-size:.88rem}footer .inner{max-width:1080px;margin:auto;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+#status{min-height:1.5em;color:#d9f3df;font-size:.9rem;margin-top:8px}
+@media(max-width:720px){header{align-items:flex-start;flex-direction:column}nav{gap:14px}.hero{padding:54px 0 44px}.intro-grid,.steps,.faq{grid-template-columns:1fr}.copy-panel{grid-template-columns:1fr}.copy-panel .btn{justify-self:start}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">DARSTELLUNG <span>FRAGWÜRDIG</span></div>
+  <nav aria-label="Hauptnavigation"><a href="#gedanke">Der Gedanke</a><a href="#anwenden">So geht's</a><a href="#hinweis">Hinweistext</a><a href="#grundsaetze">Grundsätze</a></nav>
+</header>
+<main>
+  <div class="hero">
+    <div class="eyebrow">Erst prüfen. Dann teilen.</div>
+    <h1>Nicht jede Darstellung ist eine Information.</h1>
+    <p class="lead">Ein Beitrag kann Tatsachen verkürzen, Aussagen aus dem Zusammenhang lösen oder Meinung als Nachricht erscheinen lassen. Dieser Hinweis soll dazu anregen, genauer hinzusehen – ohne jemandem die eigene Prüfung abzunehmen.</p>
+    <div class="actions"><a class="btn primary" href="#hinweis">Hinweistext verwenden</a><a class="btn secondary" href="#gedanke">Worum es geht</a></div>
+  </div>
+
+  <section id="gedanke">
+    <div class="intro-grid">
+      <div>
+        <div class="eyebrow">Der Gedanke</div>
+        <h2>Ein kurzer Hinweis. Eine eigene Prüfung.</h2>
+        <p>Wer online Inhalte liest, sollte unterscheiden können: Was ist belegt? Was ist eine Deutung? Was fehlt möglicherweise an Zusammenhang? Und welche Aussage wird durch die gewählte Darstellung besonders nahegelegt?</p>
+        <p>„Darstellung fragwürdig“ ist ein Denkanstoß. Der Hinweis behauptet nicht automatisch, dass ein Beitrag falsch ist. Er fordert dazu auf, Quelle, Zusammenhang und Wortwahl selbst zu prüfen.</p>
+      </div>
+      <aside class="note"><strong>Wichtig</strong>Der Hinweis ist keine Tatsachenfeststellung, kein Faktencheck und kein Vorwurf. Er kennzeichnet Zweifel an der Art der Darstellung – nicht die Person, die etwas veröffentlicht hat.</aside>
+    </div>
+  </section>
+
+  <section id="anwenden">
+    <div class="eyebrow">So geht's</div>
+    <h2>In drei Schritten verwenden</h2>
+    <div class="steps">
+      <article class="step"><div class="num">01 / WAHRNEHMEN</div><h3>Innehalten</h3><p>Wirkt eine Aussage verkürzt, einseitig oder aus dem Zusammenhang gerissen? Wird Meinung als Nachricht präsentiert?</p></article>
+      <article class="step"><div class="num">02 / EINORDNEN</div><h3>Selbst nachprüfen</h3><p>Quelle, vollständigen Zusammenhang und weitere verlässliche Informationen ansehen. Nicht allein aus einer Überschrift schließen.</p></article>
+      <article class="step"><div class="num">03 / HINWEISEN</div><h3>Hinweis ergänzen</h3><p>Wenn die Darstellung fragwürdig erscheint, den folgenden neutralen Hinweis kopieren und beim Beitrag verwenden.</p></article>
+    </div>
+  </section>
+
+  <section id="hinweis">
+    <div class="eyebrow">Zum Kopieren</div>
+    <h2>Der Hinweis für einen Beitrag</h2>
+    <div class="copy-panel">
+      <div>
+        <p>⚠️ <strong>Darstellung fragwürdig.</strong><br>Diese Darstellung könnte verkürzt, aus dem Zusammenhang gerissen oder meinungsbetont sein. Bitte Quelle, vollständigen Kontext und Belege eigenständig prüfen, bevor die Aussage als Information übernommen oder weiterverbreitet wird.</p>
+        <div id="status" role="status" aria-live="polite"></div>
+      </div>
+      <button class="btn" id="copy" type="button">Hinweis kopieren</button>
+    </div>
+    <p class="small" style="margin-top:14px">Der Text kann kopiert und – soweit die jeweilige Plattform es zulässt – als Kommentar oder eigener Hinweis eingefügt werden. Es besteht keine technische Verbindung zu Facebook oder anderen Plattformen.</p>
+  </section>
+
+  <section id="grundsaetze">
+    <div class="eyebrow">Grundsätze</div>
+    <h2>Was diese Seite ist – und was nicht</h2>
+    <div class="faq">
+      <article><h3>Keine automatische Prüfung</h3><p>Die Seite analysiert, bewertet oder überprüft keine fremden Beiträge. Die Prüfung bleibt bei den Leserinnen und Lesern.</p></article>
+      <article><h3>Keine politische Richtung</h3><p>Der Hinweis ist unabhängig von Partei, Weltanschauung oder Thema gedacht. Er richtet sich gegen fragwürdige Darstellungsweisen, nicht gegen bestimmte Gruppen.</p></article>
+      <article><h3>Keine Behauptung über die Wahrheit</h3><p>„Fragwürdig“ bedeutet: genauer hinsehen. Es bedeutet nicht automatisch: falsch, erfunden oder absichtlich manipuliert.</p></article>
+      <article><h3>Keine Verbindung zu Plattformen</h3><p>Diese unabhängige Informationsseite ist nicht mit Facebook, Meta oder anderen sozialen Netzwerken verbunden oder von ihnen unterstützt.</p></article>
+    </div>
+  </section>
+</main>
+<footer><div class="inner"><span>© 2026 Darstellung fragwürdig</span><span>Ein Hinweis zur kritischen Einordnung digitaler Inhalte.</span></div></footer>
+<script>
+const copyText = "⚠️ Darstellung fragwürdig.\nDiese Darstellung könnte verkürzt, aus dem Zusammenhang gerissen oder meinungsbetont sein. Bitte Quelle, vollständigen Kontext und Belege eigenständig prüfen, bevor die Aussage als Information übernommen oder weiterverbreitet wird.";
+document.getElementById("copy").addEventListener("click", async () => {
+  const status = document.getElementById("status");
+  try {
+    await navigator.clipboard.writeText(copyText);
+    status.textContent = "Der Hinweistext wurde kopiert.";
+  } catch (e) {
+    const field = document.createElement("textarea");
+    field.value = copyText;
+    field.setAttribute("readonly", "");
+    field.style.position = "absolute";
+    field.style.left = "-9999px";
+    document.body.appendChild(field);
+    field.select();
+    const ok = document.execCommand("copy");
+    field.remove();
+    status.textContent = ok ? "Der Hinweistext wurde kopiert." : "Kopieren nicht möglich. Bitte den Text markieren und manuell kopieren.";
+  }
+});
+</script>
+</body>
+</html>
